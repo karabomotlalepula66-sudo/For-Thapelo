@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You... From Karabo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #1f050b;
+      --card-bg: rgba(58, 10, 22, 0.88);
+      --pink: #ff4d8d;
+      --pink-btn: #e61e63;
+      --text: #fff5f8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #4a0b1d, var(--bg-dark) 75%);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .screen {
+      display: none;
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-shadow: 0 0 20px rgba(255, 77, 141, 0.6);
+      margin-bottom: 10px;
+    }
+
+    .script-title {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.1rem;
+      color: #ff85b3;
+      text-shadow: 0 0 18px rgba(255, 77, 141, 0.55);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 0.82rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #f3b6c8;
+      margin-bottom: 14px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 133, 179, 0.25);
+      box-shadow: 0 0 28px rgba(230, 30, 99, 0.25);
+      border-radius: 22px;
+      padding: 30px 22px;
+    }
+
+    .letter-body {
+      text-align: left;
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: #ffeaf0;
+      white-space: pre-line;
+      margin: 16px 0 8px;
+    }
+
+    .signature {
+      text-align: left;
+      margin-top: 18px;
+      font-weight: 600;
+      color: #ff9ec2;
+      white-space: pre-line;
+      line-height: 1.6;
+    }
+
+    .song-block {
+      margin: 18px 0;
+      padding: 16px;
+      border-radius: 16px;
+      background: rgba(24, 24, 27, 0.78);
+      border: 1px solid rgba(255, 133, 179, 0.2);
+      text-align: left;
+    }
+
+    .song-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #ff9ec2;
+      margin-bottom: 10px;
+    }
+
+    audio {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    .song-note {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: #ffeaf0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 13px 34px;
+      border: none;
+      border-radius: 999px;
+      background: var(--pink-btn);
+      color: #fff;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(230, 30, 99, 0.55);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.03);
+      filter: brightness(1.08);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: Opening -->
+  <section id="page-1" class="screen active">
+    <h1 class="hero-title">For You... 🩷</h1>
+    <p class="subtitle">From Karabo</p>
+    <p style="font-style: italic; color: #f6cbd8;">I created this just for you... 🩷</p>
+    <button class="btn" onclick="goTo('page-2')">Open 🩷</button>
+  </section>
+
+  <!-- PAGE 2: The Letter -->
+  <section id="page-2" class="screen">
+    <div class="card">
+      <div style="font-size: 2rem; margin-bottom: 4px;">💌</div>
+      <h2 class="script-title">For You</h2>
+
+      <div class="letter-body">Thapelo
+
+I am writing this as a reminder that I love you. You don't have to doubt that and get confused. We have known each other for a very long time, and we separated, yet we still have feelings for each other. Thank you for caring for me, making me feel comfortable, and giving me a sense of security. With you, I know I am safe. Yes, I know we can't be together and that is okay. I have written letters for you, but unfortunately, they never got to reach you, instead I read them aloud to myself for you. You might still get letters from me, but I wanted the first one to ever reach you to include both our favorite songs. Unfortunately we don't have pictures together. There were times where I felt like you were not considerate of me, but I had to remember and accept that you don't have to follow the script that is in my mind that you don't even know. And I think that some things that made me feel somehow, they were not done intentionally. I'm not supposed to get mad when certain things happen because I am not the girlfriend, and that's okay.
+
+Whenever you go through something, I want you to know that I believe in you, you are strong, and you will overcome it. May God hide you from the eyes of evil, protect you from enemies, and bring you oodles of true love.</div>
+
+      <p class="signature">Yours truly
+Munkie 🩷</p>
+
+      <button class="btn" onclick="goTo('page-3')">Next 🩷</button>
+    </div>
+  </section>
+
+  <!-- PAGE 3: Two Songs -->
+  <section id="page-3" class="screen">
+    <div class="card">
+      <h2 class="script-title">Songs For You 🎶</h2>
+      <p class="subtitle">From Karabo</p>
+
+      <!-- SONG 1: Unthinkable by Alicia Keys -->
+      <div class="song-block">
+        <p class="song-label">Unthinkable by Alicia Keys</p>
+        <audio id="song-1" controls preload="auto">
+          <!-- Save Unthinkable as song1.mp3 in your project folder -->
+          <source src="song1.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+        <p class="song-note">
+          You mentioned wanting me to remember you by this song, so I added it here for you. 🩷
+        </p>
+      </div>
+
+      <!-- SONG 2: Power Trip by Miguel feat. J. Cole -->
+      <div class="song-block">
+        <p class="song-label">Power Trip by Miguel feat. J. Cole</p>
+        <audio id="song-2" controls preload="auto">
+          <!-- Save Power Trip as song2.mp3 in your project folder -->
+          <source src="song2.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+        <p class="song-note">
+          You've been wanting to hear from my playlist, so I figured I'd drop one of my favorite songs here. 🩷
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function goTo(pageId) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(pageId).classList.add("active");
+    }
+
+    const song1 = document.getElementById("song-1");
+    const song2 = document.getElementById("song-2");
+
+    song1.addEventListener("play", () => song2.pause());
+    song2.addEventListener("play", () => song1.pause());
+  </script>
+</body>
+</html>
